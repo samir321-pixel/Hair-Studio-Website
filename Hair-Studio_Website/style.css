@@ -270,9 +270,43 @@ hr{
 .single-service:hover .service-desc{
     bottom: 40%;
     opacity: 1;
-    
+}
+#testimonial{
+    width: 100%;
+    padding: 75px 0;
+}
+
+.testimmonial-row{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.testimonial-col{
+    flex-basis: 28%;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 10px 20px 3px #00968814;
+    cursor: pointer;
 }
 @media screen and (max-widht:770px) {
+    .single-service{
+        flex-basis: 100%;
+        margin-bottom: 30px;
+    }
+    .single-service p{
+        font-size: 12px;
+    }
+    hr{
+        margin: 5px auto;
+    }
+    .single-service:hover .service-desc{
+        bottom: 25% !important;
+    }
     .title-text h1{
         font-size: 35px;
     }
